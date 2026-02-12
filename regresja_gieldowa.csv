@@ -1,0 +1,11 @@
+Rynek,Ostatnia cena,Prognoza na 5 dni
+AAPL,259.48,"[np.float64(280.07), np.float64(280.47), np.float64(280.87), np.float64(281.27), np.float64(281.67)]"
+MSFT,430.29,"[np.float64(469.12), np.float64(468.66), np.float64(468.2), np.float64(467.74), np.float64(467.28)]"
+GOOGL,338.0,"[np.float64(347.15), np.float64(348.35), np.float64(349.54), np.float64(350.74), np.float64(351.93)]"
+AMZN,239.3,"[np.float64(236.65), np.float64(236.76), np.float64(236.87), np.float64(236.98), np.float64(237.09)]"
+TSLA,430.41,"[np.float64(478.9), np.float64(479.9), np.float64(480.91), np.float64(481.91), np.float64(482.91)]"
+META,716.5,"[np.float64(616.57), np.float64(615.34), np.float64(614.1), np.float64(612.86), np.float64(611.63)]"
+NVDA,191.13,"[np.float64(188.27), np.float64(188.35), np.float64(188.42), np.float64(188.5), np.float64(188.58)]"
+JPM,305.89,"[np.float64(318.14), np.float64(318.34), np.float64(318.54), np.float64(318.74), np.float64(318.94)]"
+BTC-USD,77611.75,"[np.float64(84020.27), np.float64(83818.31), np.float64(83616.34), np.float64(83414.37), np.float64(83212.41)]"
+ETH-USD,2339.82,"[np.float64(2722.87), np.float64(2712.83), np.float64(2702.79), np.float64(2692.75), np.float64(2682.7)]"

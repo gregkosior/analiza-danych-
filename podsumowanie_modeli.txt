@@ -1,0 +1,25 @@
+ PODSUMOWANIE MODELI REGRESJI
+
+import pandas as pd
+
+plik = 'porownanie_modeli.csv'
+df = pd.read_csv(plik)
+
+ Ranking modeli (średni R2)
+ranking_modeli = df.groupby('Model')["R2 Score"].mean().sort_values(ascending=False)
+
+# Ranking tickerów (średni R2)
+ranking_tickerow = df.groupby('Ticker')["R2 Score"].mean().sort_values(ascending=False)
+
+ Najlepszy model ogólnie
+najlepszy = df.loc[df['R2 Score'].idxmax()]
+
+with open('podsumowanie_modeli.txt', 'w', encoding='utf-8') as f:
+    f.write('RANKING MODELI (średni R2):\n')
+    f.write(ranking_modeli.to_string())
+    f.write('\n\nRANKING TICKERÓW (średni R2):\n')
+    f.write(ranking_tickerow.to_string())
+    f.write('\n\nNAJLEPSZY MODEL OGÓLNIE:\n')
+    f.write(najlepszy.to_string())
+
+print('Podsumowanie zapisane do podsumowanie_modeli.txt')
